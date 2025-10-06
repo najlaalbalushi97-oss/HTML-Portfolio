@@ -1,0 +1,258 @@
+
+<html>
+
+<head>
+  
+  <title>Najla's Portfolio</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f0f0f0;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      background-color: #2c2c2c;
+      color: white;
+      padding: 40px 20px;
+      
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      font-weight: 400;
+      color: #ccc;
+    }
+
+    main {
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 16px;
+      
+    }
+
+    /* Project Section */
+    .project {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .project h3 a {
+      
+      color: #0078d7;
+      font-size: 1.4rem;
+      font-weight: 600;
+    }
+
+    .project img {
+      border-radius: 10px;
+      margin-top: 15px;
+      
+    }
+
+    .project img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Movie Section */
+    .movie-box {
+      background-color: #f4f6f8;
+      border-radius: 14px;
+      padding: 30px;
+      margin: 40px auto;
+    }
+
+    .movie-box h2 {
+      color: #2c3e50;
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 2rem;
+    }
+
+    .movie-box h3 {
+      text-align: center;
+      color: #555;
+      margin-bottom: 25px;
+      font-weight: 500;
+    }
+
+    .movie {
+      background: white;
+      border-radius: 10px;
+      margin: 20px auto;
+      padding: 15px 25px;
+      max-width: 600px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .movie:hover {
+      transform: translateY(-5px);
+    }
+
+    .movie h4 {
+      color: #0078d7;
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .movie p {
+      color: #444;
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    /* Birthday Section */
+    .birthday-box {
+      background-color: #fff5f5;
+      border-radius: 14px;
+      padding: 30px;
+      margin: 50px auto;
+      
+    }
+
+    .birthday-box h2 {
+      color: #e63946;
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .birthday-box h3 {
+      text-align: center;
+      color: #555;
+      font-weight: 500;
+      margin-bottom: 25px;
+    }
+
+    .birthday-box img {
+      display: block;
+      margin: 0 auto 25px;
+      border-radius: 12px;
+      width: 60%;
+      max-width: 100%;
+      height: auto;
+      
+    }
+
+    .birthday-box h4 {
+      text-align: center;
+      color: #2c3e50;
+      margin-top: 20px;
+    }
+
+    .birthday-box ul {
+      
+      text-align: center;
+      margin: 10px 40px;
+      color: #444;
+      line-height: 1.8;
+      font-size: 1rem;
+      display: inline-block;
+    }
+
+    .birthday-box ul li::marker {
+      color: #150204;
+      
+      
+    }
+
+    /* Links & Footer */
+    .links {
+      text-align: center;
+      margin-top: 40px;
+
+    }
+
+    .links a {
+      text-decoration: none;
+      color: white;
+      background-color: #0078d7;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin: 10px;
+      display: inline-block;
+      
+    }
+
+    .links a:hover {
+      background-color: #005fa3;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Najla's Portfolio</h1>
+    <h2>I'm a Web Developer</h2>
+  </header>
+
+  <main>
+    <section class="project">
+      <h3><a href="#">🎬 Movie Ranking Project</a></h3>
+
+      <div class="movie-box">
+        <h2>The Best Movies According to me</h2>
+        <h3>My top 3 movies of all time</h3>
+        <div class="movie">
+          <h4>Confession</h4>
+          <p>An intense psychological thriller about truth, guilt, and redemption.</p>
+        </div>
+
+        <div class="movie">
+          <h4>The Hunt</h4>
+          <p>A deeply emotional story exploring human fear and injustice. Stunningly powerful.</p>
+        </div>
+
+        <div class="movie">
+          <h4>The Witness</h4>
+          <p>A gripping drama that keeps you questioning morality and courage till the end.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project">
+      <h3><a href="#">🎉 Birthday Invite Project</a></h3>
+
+      <div class="birthday-box">
+        <h2>It's My Birthday!</h2>
+        <h3>On the 5th November 🎂</h3>
+        <img src="./assets/images/cake.jpg" alt="Birthday cake with candles">
+
+        <h4>What to bring:</h4>
+        <ul>
+          <li>Balloons (I love balloons!)</li>
+          <li>Cake (I'm really good at eating 😋)</li>
+          <li>An appetite (There will be lots of food!)</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="links">
+      <a href="./public/about.html">About Me</a>
+      <a href="./public/contact.html">Contact Me</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Najla | Designed with ❤️ and Creativity</p>
+  </footer>
+</body>
+
+</html>
